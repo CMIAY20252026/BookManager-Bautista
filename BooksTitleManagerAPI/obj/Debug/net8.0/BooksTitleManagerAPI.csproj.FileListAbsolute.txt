@@ -1,0 +1,105 @@
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\appsettings.Development.json
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\appsettings.json
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.staticwebassets.endpoints.json
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.exe
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.deps.json
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.runtimeconfig.json
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.dll
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.pdb
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\CMI repo\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.csproj.AssemblyReference.cache
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.GeneratedMSBuildEditorConfig.editorconfig
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.AssemblyInfoInputs.cache
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.AssemblyInfo.cs
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.csproj.CoreCompileInputs.cache
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.MvcApplicationPartsAssemblyInfo.cs
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.MvcApplicationPartsAssemblyInfo.cache
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\scopedcss\bundle\BooksTitleManagerAPI.styles.css
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.development.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTit.377A3356.Up2Date
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.dll
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\refint\BooksTitleManagerAPI.dll
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.pdb
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.genruntimeconfig.cache
+F:\CMI repo\BooksTitleManagerAPI\obj\Debug\net8.0\ref\BooksTitleManagerAPI.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\appsettings.Development.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\appsettings.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.staticwebassets.endpoints.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.exe
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.deps.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.runtimeconfig.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.pdb
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.csproj.AssemblyReference.cache
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.GeneratedMSBuildEditorConfig.editorconfig
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.AssemblyInfoInputs.cache
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.AssemblyInfo.cs
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.csproj.CoreCompileInputs.cache
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.MvcApplicationPartsAssemblyInfo.cs
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.MvcApplicationPartsAssemblyInfo.cache
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\scopedcss\bundle\BooksTitleManagerAPI.styles.css
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.development.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTit.377A3356.Up2Date
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\refint\BooksTitleManagerAPI.dll
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.pdb
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.genruntimeconfig.cache
+F:\CMI repo\BookManager\BooksTitleManagerAPI\obj\Debug\net8.0\ref\BooksTitleManagerAPI.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\appsettings.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.staticwebassets.endpoints.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.exe
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.deps.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.runtimeconfig.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\BooksTitleManagerAPI.pdb
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.csproj.AssemblyReference.cache
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.AssemblyInfoInputs.cache
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.AssemblyInfo.cs
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.csproj.CoreCompileInputs.cache
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\scopedcss\bundle\BooksTitleManagerAPI.styles.css
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTit.377A3356.Up2Date
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\refint\BooksTitleManagerAPI.dll
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.pdb
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\BooksTitleManagerAPI.genruntimeconfig.cache
+C:\Appsdev\BookManager-Bautista\BooksTitleManagerAPI\obj\Debug\net8.0\ref\BooksTitleManagerAPI.dll
