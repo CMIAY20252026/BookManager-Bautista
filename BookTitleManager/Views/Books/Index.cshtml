@@ -1,4 +1,5 @@
-﻿@model List<BookTitleManager.Models.BooksModel>
+﻿@using System.Net
+@model List<BookTitleManager.Models.BooksModel>
 @{
     ViewData["Title"] = "Books";
 }
@@ -6,14 +7,12 @@
 <h2>Book List</h2>
 
 <form method="get" asp-action="Index" class="mb-3">
-    <input type="text" name="search" value="@ViewBag.Search" placeholder="Search books..." />
+    <input type="text" name="search" value="@ViewBag.Search" placeholder="Search books here." />
     <button type="submit">Search</button>
     <a asp-action="Index">Clear</a>
 </form>
 
-<a asp-action="Create" class="btn btn-primary">Add New Book</a>
-
-<table class="table table-bordered mt-3">
+<table class="table table-bordered">
     <thead>
         <tr>
             <th>ID</th>
@@ -29,8 +28,12 @@
                 <td>@book.Id</td>
                 <td>@book.Title</td>
                 <td>@book.Author</td>
-                <td><button class="btn btn-danger">Delete</button></td>
+                <td>
+                    <a href="@Url.Action("Edit", "Books", new { id =book.Id })" class="btn btn-secondary">Edit</a>
+                    <button type="button" class="btn btn-danger">Delete</button>
+                </td>
             </tr>
         }
     </tbody>
 </table>
+<a asp-action="Create" class="btn btn-primary">Add New Book</a>
