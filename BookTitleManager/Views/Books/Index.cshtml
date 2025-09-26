@@ -29,11 +29,15 @@
                 <td>@book.Title</td>
                 <td>@book.Author</td>
                 <td>
-                    <a href="@Url.Action("Edit", "Books", new { id =book.Id })" class="btn btn-secondary">Edit</a>
-                    <button type="button" class="btn btn-danger">Delete</button>
+                    <a asp-action="Edit" asp-route-id="@book.Id" class="btn btn-secondary">Edit</a>
+
+                    <form asp-action="Delete" asp-route-id="@book.Id" method="post" style="display:inline;">
+                        <button type="submit" class="btn btn-danger">Delete</button>
+                    </form>
                 </td>
             </tr>
         }
     </tbody>
 </table>
+
 <a asp-action="Create" class="btn btn-primary">Add New Book</a>

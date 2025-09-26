@@ -1,4 +1,6 @@
-﻿using BookTitleManager.Models;
+﻿using System.Net.Http;
+using System.Net.Http.Json;
+using BookTitleManager.Models;
 using Newtonsoft.Json;
 
 namespace BookTitleManager.Services
@@ -9,7 +11,6 @@ namespace BookTitleManager.Services
 
         public BookService(HttpClient httpClient)
         {
-            httpClient.BaseAddress = new Uri("https://localhost:7001/api/");
             _httpClient = httpClient;
         }
 
@@ -42,5 +43,41 @@ namespace BookTitleManager.Services
             }
         }
 
+
+        public async Task UpdateBookAsync(BooksModel book)
+        {
+            var response = await _httpClient.PutAsJsonAsync($"BooksAPI/{book.Id}", book);
+
+            if (!response.IsSuccessStatusCode)
+            {
+                var error = await response.Content.ReadAsStringAsync();
+                throw new HttpRequestException($"API call failed: {response.StatusCode}, {error}");
+            }
+        }
+
+        public async Task DeleteBookAsync(int id)
+        {
+            var response = await _httpClient.DeleteAsync($"BooksAPI/{id}");
+
+            if (!response.IsSuccessStatusCode)
+            {
+                var error = await response.Content.ReadAsStringAsync();
+                throw new HttpRequestException($"API call failed: {response.StatusCode}, {error}");
+            }
+        }
+
+        public async Task<BooksModel> GetBookByIdAsync(int id)
+        {
+            var response = await _httpClient.GetAsync($"BooksAPI/{id}");
+
+            if (!response.IsSuccessStatusCode)
+            {
+                var error = await response.Content.ReadAsStringAsync();
+                throw new HttpRequestException($"API call failed: {response.StatusCode}, {error}");
+            }
+
+            var content = await response.Content.ReadAsStringAsync();
+            return JsonConvert.DeserializeObject<BooksModel>(content)!;
+        }
     }
 }

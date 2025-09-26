@@ -10,7 +10,19 @@ namespace BookTitleManager
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
-            builder.Services.AddHttpClient<BookService>();
+
+            // Configure HttpClient for BookService
+            var baseUrl = builder.Configuration["ApiSettings:BaseUrl"];
+
+            if (string.IsNullOrEmpty(baseUrl))
+            {
+                throw new InvalidOperationException("API BaseUrl is missing from configuration.");
+            }
+
+            builder.Services.AddHttpClient<BookService>(client =>
+            {
+                client.BaseAddress = new Uri(baseUrl);
+            });
 
             var app = builder.Build();
 
@@ -18,7 +30,6 @@ namespace BookTitleManager
             if (!app.Environment.IsDevelopment())
             {
                 app.UseExceptionHandler("/Home/Error");
-                // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
                 app.UseHsts();
             }
 
